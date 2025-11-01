@@ -1,0 +1,70 @@
+{
+    "doctors": [
+        {
+            "id": "7f5bc323-9e57-4d16-b16f-466cfee50f3c",
+            "name": "Dr. Debasis Paul",
+            "age": 45,
+            "gender": "M",
+            "contact": "019000000000",
+            "specialization": "Cardiologist",
+            "doctorVisit": "800"
+        }
+    ],
+    "patients": [
+        {
+            "id": "b79c6347-fd76-4470-b7ce-75ac65fda6fe",
+            "name": "Kawsar Alam",
+            "age": 25,
+            "gender": "M",
+            "contact": "013000000000",
+            "location": "Dhaka",
+            "medical_history": [
+                "Chest Pain"
+            ]
+        }
+    ],
+    "appointments": [
+        {
+            "id": "0ccab7c5-0c62-483b-b188-b506065e014b",
+            "patient_id": "b79c6",
+            "doctor_id": "7f5bc",
+            "date_time": "2025-10-15T06:00:00",
+            "appointment_type": "Inperson",
+            "details": {
+                "room_number": "205"
+            },
+            "status": "scheduled"
+        }
+    ],
+    "billings": [
+        {
+            "id": "25905029-c4c2-4175-bf8e-e2739b3e60f0",
+            "patient_id": "b79c6",
+            "items": [
+                {
+                    "desc": "Pacet 200mg",
+                    "amount": 100.0
+                },
+                {
+                    "desc": "Noclog 75mg",
+                    "amount": 120.0
+                },
+                {
+                    "desc": "Esoral 20mg",
+                    "amount": 170.0
+                },
+                {
+                    "desc": "Aspirin 75mg",
+                    "amount": 400.0
+                },
+                {
+                    "desc": "atropin 0.6mg",
+                    "amount": 250.0
+                }
+            ],
+            "tax_rate": 0.03,
+            "discount": 0.05,
+            "created_at": "2025-11-01T06:28:48.871344"
+        }
+    ]
+}
